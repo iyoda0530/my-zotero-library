@@ -1,5 +1,20 @@
 # Zotero My Library
 
+## ScienceDirect Full Text PDF
+- **Auther**: 
+- **Publication**: N/A
+- **Abstract**: なし
+
+## ScienceDirect Snapshot
+- **Auther**: 
+- **Publication**: N/A
+- **Abstract**: なし
+
+## Small angle neutron scattering studies on structural inhomogeneities in polymer gels: irradiation cross-linked gels vs chemically cross-linked gels
+- **Auther**: Norisuye, Masui, Kida, Ikuta, Kokufuta, Ito, Panyukov, Shibayama
+- **Publication**: 2002-09-01
+- **Abstract**: A comparison of network structure in a solvent was made for two types of poly(N-isopropylacrylamide) gels cross-linked by chemical reaction with N,N′-methylenebisacrylamide (BIS) (chemical gels) and by γ-ray irradiation (γ-ray gels). The cross-linking density dependence for these gels was examined by small angle neutron scattering (SANS). The SANS results indicated an increase of frozen inhomogeneities with an introduction of cross-links for both chemical and γ-ray gels. However, it was found that the effect of cross-linking is much stronger in the chemical gels than in the γ-ray gels. The differences in the structure were successfully interpreted by a statistical-mechanical theory of gels proposed by Panyukov–Rabin (Phys. Rep. 269 (1996) 1). The degree of polymerization between cross-links, N, was a decreasing function of cross-linking content for both types of gels, while that for the γ-ray gels was a weak function of irradiation dose. Quantitative analyses on BIS concentration and γ-ray dose dependence led to an experimental evidence of the existence of cross-linking saturation threshold.
+
 ## Snapshot
 - **Auther**: 
 - **Publication**: N/A
@@ -512,21 +527,6 @@ polymerization improves the transparency of gels, optical transparency alone doe
 - **Abstract**: なし
 
 ## フルテキスト
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## Zhao et al., Tissue and Cell, 2023
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## 受け入れたバージョン
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## PDF
 - **Auther**: 
 - **Publication**: N/A
 - **Abstract**: なし
