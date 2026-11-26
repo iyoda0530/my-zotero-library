@@ -1,5 +1,60 @@
 # Zotero My Library
 
+## Viscometric properties of dilute solutions of hydrolyzed polyacrylamide
+- **Auther**: Klenina, Lebedeva
+- **Publication**: 1983-01-01
+- **Abstract**: The authors have measured the concentration dependence of the reduced viscosity ηsp/c of hydrolyzed polyacrylamide with different degrees of hydrolysis h and neutralization α in dilute solutions of different ionic strength Cs. It is shown that [η] of the polymer (α=1) is a linear function of 1/√Cs. At Cs = 1·91 mole/l. the value [η] does not depend on h so that the MW of hydrolyzed polyacrylamide with different h may be calculated from the same Mark-Kuhn formula. For samples with h ⩾0·2 and α⩽0·5 an anomalous dependence of function ηsp/c-c is found for all values of Cs studied (0·005−1·910 mole/l.) which is explained by the self-ionization of the neutralized carboxyl groups of the polymer on dilution of the solution and the associated increase in the charge of the chain molecule and also by rupture of the possible intramolecular hydrogen bonds between the amide and carboxyl groups.
+
+## Snapshot
+- **Auther**: 
+- **Publication**: N/A
+- **Abstract**: なし
+
+## Solution properties of poly(N,N-dimethylacrylamide)
+- **Auther**: Trossarelli, Meirone
+- **Publication**: 1962
+- **Abstract**: In connection with the research on the influence of the substituents on the intrinsic configurational character of the polymers of the derivatives of acrylic acid as related to the solution properties, experiments have been made on poly(N,N-substituted acrylamides). In the present paper the results obtained by light scattering and viscosity on the behavior in methanol at 25°C. and in water at 25 and 40°C. of unfractionated samples of poly(N,N-dimethylacrylamide) with molecular weights ranging from 5 × 104 to 1.2 × 106 are reported. The intrinsic viscosity-molecular weight relationships for the polymer dissolved in the three solvents are reported, as well as the viscometric constant Ki in ideal solution and the (ri2/M)1/2 ratio which characterize the polymer. By comparing the value of the (ri2/M)1/2 ratio for poly(N,N-dimethylacrylamide) with those already reported for poly(methyl acrylate) and poly(acrylic acid) and other nonionic polymers, it is shown that the N(CH3)2 groups have practically no influence upon the configurational character of the polymer chain.
+
+## Snapshot
+- **Auther**: 
+- **Publication**: N/A
+- **Abstract**: なし
+
+## 報告したバージョン
+- **Auther**: 
+- **Publication**: N/A
+- **Abstract**: なし
+
+## Friction through molecular adsorption at the sliding interface of hydrogels: theory and experiments
+- **Auther**: Ciapa, Olanier, Tran, Frétigny, Chateauminois, Verneuil
+- **Publication**: 2024-08-14
+- **Abstract**: We report on the frictional properties of thin (≈μm) poly(dimethylacrylamide) hydrogel films within contacts with spherical silica probes. In order to focus on the contribution to friction of interfacial dissipation, a dedicated rotational setup is designed which allows to suppress poroelastic flows while ensuring a uniform velocity field at the sliding interface. The physical-chemistry of the interface is varied from the grafting of various silanes on the silica probes. Remarkably, we identify a velocity range in which the average frictional stress systematically varies with the logarithm of the sliding velocity. This dependency is found to be sensitive to the physical-chemistry of the silica surfaces. Experimental observations are discussed in the light of a molecular model where friction arises from thermally activated adsorption of polymer chains at the sliding interface, their elastic stretching and subsequent desorption. From this theoretical description, our experimental data provide us with adhesion energies and characteristic times for molecular adsorption that are found consistent with the physico-chemistry of the chemically-modified silica surfaces.
+
+## ScienceDirect Full Text PDF
+- **Auther**: 
+- **Publication**: N/A
+- **Abstract**: なし
+
+## ScienceDirect Snapshot
+- **Auther**: 
+- **Publication**: N/A
+- **Abstract**: なし
+
+## Force spectroscopy of polymers: Studying on intramolecular and intermolecular interactions in single molecular level
+- **Auther**: Zhang, Liu, Wang
+- **Publication**: 2008-07-28
+- **Abstract**: Single molecule force spectroscopy (SMFS) is a powerful means in studying the intramolecular and intermolecular interactions in polymer and supramolecular systems, thus opening new horizons for nanomechanic chemistry. This feature article concerns mainly how to employ AFM-based SMFS to obtain some of the important information which is not available by conventional characterizing methods, including single chain mechanics, the interfacial conformation and adhesive energy of polymers, interaction between macromolecules and small molecules, and the direct measurement of intermolecular forces. In addition, some of the recent advances in using the SMFS to bottom–up assembly of functional nanostructure are also discussed.
+
+## Snapshot
+- **Auther**: 
+- **Publication**: N/A
+- **Abstract**: なし
+
+## Estimation of the characteristic ratio of polyacrylamide in water and in a mixed theta-solvent
+- **Auther**: Bohdanecký, Petrus, Sedláček
+- **Publication**: 1983
+- **Abstract**: Solutions of nine polyacrylamide fractions (3300 g · mol−1 < molar mass < 800 000 g · mol−1) in water at 25°C and in a mixed theta-solvent (Water-methanol, 3:2 parts by volume) at 20°C were studied by light scattering, sedimentation and viscometry. From measurements in water the characteristic ratio was estimated to be C∞ = 8,5. A somewhat higher value was obtained in the mixed solvent. An explanation of the large span of the reported C∞ values is proposed.
+
 ## Full Text PDF
 - **Auther**: 
 - **Publication**: N/A
@@ -472,61 +527,6 @@ polymerization improves the transparency of gels, optical transparency alone doe
 - **Abstract**: なし
 
 ## PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## 報告したバージョン
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## Full Text PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## Full Text PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## ScienceDirect Full Text PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## Full Text PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## Full Text PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## 受け入れたバージョン
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## ScienceDirect Full Text PDF
 - **Auther**: 
 - **Publication**: N/A
 - **Abstract**: なし
