@@ -1,5 +1,15 @@
 # Zotero My Library
 
+## Full Text PDF
+- **Auther**: 
+- **Publication**: N/A
+- **Abstract**: なし
+
+## Preparation of ureido group bearing polymers and their upper critical solution temperature in water
+- **Auther**: Fujihara, Itsuki, Shimada, Maruyama, Sagawa, Shikata, Yusa
+- **Publication**: 2016
+- **Abstract**: Poly(2-ureidoethylmethacrylate) (PUEMn) was synthesized via reversible addition-fragmentation chain transfer (RAFT) radical polymerization and following polymer reaction. We prepared two PUEMn samples with different degrees of polymerization (n = 100 and 49). The polymers exhibited upper critical solution temperature (UCST) in phosphate-buffered saline (PBS) solution. The phase separation temperature (Tp) in PBS can be controlled ranging from 17 to 55 °C by changing molecular weight of the polymer, polymer concentration, and adding NaCl concentration. The polymers in PBS formed coacervate drops by liquid–liquid phase separations below Tp. Results of the dielectric relaxation measurement, the hydration number per monomeric unit was 5 above Tp. Based on a fluorescence study, the polymer formed slightly hydrophobic environments below Tp. The liquid–liquid phase separation was occurred presumably because of weak hydrophobic interactions and intermolecularly hydrogen bonding interactions between the pendant ureido groups. © 2016 Wiley Periodicals, Inc. J. Polym. Sci., Part A: Polym. Chem. 2016, 54, 2845–2854
+
 ## ScienceDirect Full Text PDF
 - **Auther**: 
 - **Publication**: N/A
@@ -517,16 +527,6 @@ polymerization improves the transparency of gels, optical transparency alone doe
 - **Abstract**: なし
 
 ## ScienceDirect Full Text PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## IOP Full Text PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## フルテキスト
 - **Auther**: 
 - **Publication**: N/A
 - **Abstract**: なし
