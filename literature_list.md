@@ -1,5 +1,42 @@
 # Zotero My Library
 
+## Snapshot
+- **Auther**: 
+- **Publication**: N/A
+- **Abstract**: なし
+
+## 報告したバージョン
+- **Auther**: 
+- **Publication**: N/A
+- **Abstract**: なし
+
+## Swelling Dynamics of Surface-Attached Hydrogel Thin Films in Vapor Flows
+- **Auther**: Delavoipière, Heurtefeu, Teisseire, Chateauminois, Tran, Fermigier, Verneuil
+- **Publication**: 2018-12-18
+- **Abstract**: Hydrogel coatings
+absorb water vapor, or other solvents, and, as
+such, are good candidates for antifog applications. In the present study, the transfer of vapor from the atmosphere to hydrogel thin films is measured in a situation where water vapor flows alongside the coating which is set to a temperature lower than the ambient temperature. The effect of the physico-chemistry of the hydrogel film on the swelling kinetics is particularly investigated. By using model thin films of surface-grafted polymer networks with controlled thickness, varied cross-links density, and varied affinity for water, we were able to determine the effect of the film hygroscopy on the dynamics of swelling of the film. These experimental results are accounted for by a diffusion-advection model that is supplemented with a boundary condition at the hydrogel surface: we show that the latter can be determined from the equilibrium sorption isotherms of the polymer films. Altogether, this paper offers a predictive tool for the swelling kinetics of any hydrophilic hydrogel thin film.
+
+## Snapshot
+- **Auther**: 
+- **Publication**: N/A
+- **Abstract**: なし
+
+## ScienceDirect Full Text PDF
+- **Auther**: 
+- **Publication**: N/A
+- **Abstract**: なし
+
+## ScienceDirect Snapshot
+- **Auther**: 
+- **Publication**: N/A
+- **Abstract**: なし
+
+## Suppression of inhomogeneities in hydrogels formed by free-radical crosslinking copolymerization
+- **Auther**: Orakdogen, Kizilay, Okay
+- **Publication**: 2005-11-28
+- **Abstract**: Network microstructures of poly(acrylamide) (PAAm) and poly(N,N-dimethylacrylamide) (PDMA) hydrogels were compared by static light scattering and elasticity measurements. The hydrogels were prepared by free-radical crosslinking copolymerization of the monomers acrylamide (AAm) or N,N-dimethylacrylamide (DMA) with N,N′-methylenebis(acrylamide) as a crosslinker. During the formation of PAAm gels, the reaction time dependence of the scattered light intensity exhibits a maximum at a critical reaction time, while in case of PDMA gels, both a maximum and a minimum were observed, corresponding to the chain overlap threshold and the gel point, respectively. This difference in the time-course between the two gelling systems is due to the late onset of gelation in the DMA system with respect to the critical overlap concentration. Compared to the AAm system, no significant scattered light intensity rise was observed during the crosslinking polymerization of DMA. It was shown that, regardless of the crosslinker ratio and of the initial monomer concentration, PDMA gel is much more homogeneous than the corresponding PAAm gel due to the shift of the gelation threshold to the semidilute regime of the reaction system. The results suggest that the spatial gel inhomogeneity can be controlled by varying the gel point with respect to the critical overlap concentration during the preparation of gels by free-radical mechanism.
+
 ## Viscometric properties of dilute solutions of hydrolyzed polyacrylamide
 - **Auther**: Klenina, Lebedeva
 - **Publication**: 1983-01-01
@@ -487,41 +524,6 @@ polymerization improves the transparency of gels, optical transparency alone doe
 - **Abstract**: なし
 
 ## PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## Full Text PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## Full Text PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## Full Text PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## ScienceDirect Full Text PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## Full Text PDF
 - **Auther**: 
 - **Publication**: N/A
 - **Abstract**: なし
