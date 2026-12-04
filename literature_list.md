@@ -257,11 +257,6 @@ glycol) diacrylate (PEGDA) macromers, are widely used for a number of potential 
 - **Publication**: N/A
 - **Abstract**: なし
 
-## Snapshot
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
 ## Evaluation of incoherent scattering intensity by transmission and sample thickness
 - **Auther**: Shibayama, Matsunaga, Nagao
 - **Publication**: 2009-08-01
@@ -504,6 +499,11 @@ polymerization improves the transparency of gels, optical transparency alone doe
 - **Abstract**: なし
 
 ## Full Text PDF
+- **Auther**: 
+- **Publication**: N/A
+- **Abstract**: なし
+
+## PDF
 - **Auther**: 
 - **Publication**: N/A
 - **Abstract**: なし
