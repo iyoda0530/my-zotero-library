@@ -1,5 +1,32 @@
 # Zotero My Library
 
+## Full Text PDF
+- **Auther**: 
+- **Publication**: N/A
+- **Abstract**: なし
+
+## Bioinspired Lubricity from Surface Gel Layers
+- **Auther**: Al Kindi, Courelli, Ogbonna, Urueña, Chau, Pitenis
+- **Publication**: 2024-05-14
+- **Abstract**: Surface gel layers
+on commercially available contact lenses have
+been shown to reduce frictional shear stresses and mitigate damage during sliding contact with fragile epithelial cell layers in vitro. Spencer and co-workers recently demonstrated that surface gel layers could arise   from oxygen-inhibited free-radical polymerization. In this study, polyacrylamide hydrogel shell probes (7.5 wt % acrylamide, 0.3 wt % N,N'-methylenebisacrylamide) were polymerized
+in three hemispherical molds listed in order of decreasing surface energy and increasing oxygen permeability: borosilicate glass, polyether ether ketone (PEEK), and polytetrafluoroethylene (PTFE). Hydrogel probes polymerized in PEEK and PTFE molds exhibited 100× lower
+elastic moduli at the surface (EPEEK* = 80 ± 31 and EPTFE* = 106 ± 26 Pa, respectively)
+than
+those polymerized in glass molds (Eglass* = 31,560 ± 1,570 Pa),
+in agreement
+with previous investigations by Spencer and co-workers. Biotribological
+experiments revealed that hydrogel probes with surface gel layers
+reduced frictional shear stresses against cells (τPEEK = 35 ± 15 and τPTFE = 22 ± 16 Pa) more than those without (τglass = 68 ± 15 Pa) and offered greater protection
+against cell damage when sliding against human telomerase-immortalized
+corneal epithelial (hTCEpi) cell monolayers. Our work demonstrates
+that the “mold effect” resulting in oxygen-inhibition
+polymerization creates hydrogels with surface gel layers that reduce
+shear stresses in sliding contact with cell monolayers, similar to
+the protection offered by gradient mucin gel networks across epithelial
+cell layers.
+
 ## Snapshot
 - **Auther**: 
 - **Publication**: N/A
@@ -499,16 +526,6 @@ polymerization improves the transparency of gels, optical transparency alone doe
 - **Abstract**: なし
 
 ## Full Text PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## PDF
-- **Auther**: 
-- **Publication**: N/A
-- **Abstract**: なし
-
-## PDF
 - **Auther**: 
 - **Publication**: N/A
 - **Abstract**: なし
